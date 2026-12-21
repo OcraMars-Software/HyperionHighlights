@@ -1,7 +1,7 @@
 <p align="center">
   <a href="https://hyperion.ocramars.com">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/hyperion-dark.svg">
+      <source media="(prefers-color-scheme: dark)" srcset="assets/hyperion-on-dark.svg">
       <img src="assets/hyperion.svg" alt="Hyperion Highlights" width="420">
     </picture>
   </a>
