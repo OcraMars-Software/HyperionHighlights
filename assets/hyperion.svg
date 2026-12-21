@@ -8,7 +8,7 @@
    version="1.1"
    id="svg1"
    inkscape:version="1.4.2 (f4327f4, 2025-05-13)"
-   sodipodi:docname="visual_horizontal.svg"
+   sodipodi:docname="visual_horizontal_negative.svg"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
    xmlns="http://www.w3.org/2000/svg"
@@ -102,11 +102,11 @@
        d="M 128,0 H 31.999999 L 0,31.999999 v 95.999991 l 31.999999,-0.05 V 47.999999 l 16,-16 H 128 Z"
        id="path5" />
     <path
-       style="fill:url(#swatch11);stroke-width:0.264583"
+       style="fill:url(#swatch12);stroke-width:0.264583"
        d="M 20,0 0,20 V 80 H 20 V 30 L 30,20 H 80 V 0 Z"
        id="path8" />
     <path
-       style="fill:url(#swatch11);fill-opacity:1;stroke-width:0.264583"
+       style="fill:url(#swatch12);fill-opacity:1;stroke-width:0.264583"
        d="m 0,340 20,20 H 80 V 340 H 30 L 20,330 V 280 H 0 Z"
        id="path8-2" />
     <path
@@ -114,7 +114,7 @@
        d="m 200,0 20,20 V 80 H 200 V 30 L 190,20 H 140 V 0 Z"
        id="path8-7" />
     <path
-       style="fill:url(#swatch11);stroke-width:0.264583"
+       style="fill:url(#swatch12);stroke-width:0.264583"
        d="m 220,340 -20,20 h -60 v -20 h 50 l 10,-10 v -50 h 20 z"
        id="path8-2-9" />
     <path
@@ -122,7 +122,7 @@
        d="M 79.999998,100.05652 20,160 v 80 L 39.999999,260 140,259.4991 200,200 v -80 l -20,-20 z"
        id="path9" />
     <path
-       style="fill:url(#swatch11);fill-opacity:1;stroke-width:0.264583"
+       style="fill:url(#swatch12);fill-opacity:1;stroke-width:0.264583"
        d="M 279.99999,39.999999 H 290 V 319.99998 h -10.00001 z"
        id="path12" />
     <text
@@ -138,24 +138,24 @@
          y="192.23244">Hype</tspan></text>
     <text
        xml:space="preserve"
-       style="font-size:139.092px;font-family:'Space Mono';-inkscape-font-specification:'Space Mono, Normal';text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:url(#swatch11);fill-opacity:1;stroke-width:0.264582"
+       style="font-size:139.092px;font-family:'Space Mono';-inkscape-font-specification:'Space Mono, Normal';text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:url(#swatch12);fill-opacity:1;stroke-width:0.264582"
        x="664.1156"
        y="192.23244"
        id="text12-3"><tspan
          sodipodi:role="line"
          id="tspan12-3"
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:139.092px;font-family:Oxanium;-inkscape-font-specification:'Oxanium, @wght=600';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;font-variation-settings:'wght' 600;fill:url(#swatch11);stroke-width:0.264582"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:139.092px;font-family:Oxanium;-inkscape-font-specification:'Oxanium, @wght=600';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;font-variation-settings:'wght' 600;fill:url(#swatch12);stroke-width:0.264582"
          x="664.1156"
          y="192.23244">rion</tspan></text>
     <text
        xml:space="preserve"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:43.6418px;font-family:Oxanium;-inkscape-font-specification:'Oxanium, @wght=600';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;font-variation-settings:'wght' 600;text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:url(#swatch11);fill-opacity:1;stroke-width:0.264583"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:43.6418px;font-family:Oxanium;-inkscape-font-specification:'Oxanium, @wght=600';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;font-variation-settings:'wght' 600;text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:url(#swatch12);fill-opacity:1;stroke-width:0.264583"
        x="336.81415"
        y="278.297"
        id="text13"><tspan
          sodipodi:role="line"
          id="tspan13"
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:43.6418px;font-family:'Space Mono';-inkscape-font-specification:'Space Mono, @wght=600';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;font-variation-settings:'wght' 600;stroke-width:0.264583;fill:url(#swatch11)"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:43.6418px;font-family:'Space Mono';-inkscape-font-specification:'Space Mono, @wght=600';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;font-variation-settings:'wght' 600;stroke-width:0.264583;fill:url(#swatch12)"
          x="336.81415"
          y="278.297">HIGHLIGHTS</tspan></text>
   </g>
