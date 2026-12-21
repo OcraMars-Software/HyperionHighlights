@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="909.99921mm"
+   height="360mm"
+   viewBox="0 0 909.99921 360"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.2 (f4327f4, 2025-05-13)"
+   sodipodi:docname="visual_horizontal_negative.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     showgrid="true"
+     inkscape:zoom="0.36756309"
+     inkscape:cx="1314.0601"
+     inkscape:cy="140.112"
+     inkscape:window-width="3440"
+     inkscape:window-height="1369"
+     inkscape:window-x="2552"
+     inkscape:window-y="201"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1">
+    <inkscape:grid
+       id="grid1"
+       units="mm"
+       originx="0"
+       originy="0"
+       spacingx="9.9999999"
+       spacingy="9.9999999"
+       empcolor="#0099e5"
+       empopacity="0.30196078"
+       color="#0099e5"
+       opacity="0.14901961"
+       empspacing="2"
+       enabled="true"
+       visible="true" />
+  </sodipodi:namedview>
+  <defs
+     id="defs1">
+    <linearGradient
+       id="swatch12"
+       inkscape:swatch="solid"
+       inkscape:label="Notte"
+       gradientTransform="matrix(0.03330226,0,0,0.02913948,-19.650753,134.33787)">
+      <stop
+         style="stop-color:#0e0e10;stop-opacity:1;"
+         offset="0"
+         id="stop12" />
+    </linearGradient>
+    <linearGradient
+       id="swatch11"
+       inkscape:swatch="solid"
+       inkscape:label="Luce"
+       gradientTransform="translate(335.93831)">
+      <stop
+         style="stop-color:#f3f3f5;stop-opacity:1;"
+         offset="0"
+         id="stop11" />
+    </linearGradient>
+    <linearGradient
+       id="swatch10"
+       inkscape:swatch="solid"
+       inkscape:label="Ambra">
+      <stop
+         style="stop-color:#ffb020;stop-opacity:1;"
+         offset="0"
+         id="stop10" />
+    </linearGradient>
+    <linearGradient
+       id="swatch9"
+       inkscape:swatch="solid"
+       inkscape:label="Viola">
+      <stop
+         style="stop-color:#8b5cf6;stop-opacity:1;"
+         offset="0"
+         id="stop9" />
+    </linearGradient>
+  </defs>
+  <g
+     inkscape:label="Livello 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <path
+       style="fill:url(#swatch11);stroke-width:0.264583"
+       d="M 16,0 H 64.000001 V 15.999999 H 16 V 63.999998 L 0,63.52509 V 15.999999 Z"
+       id="path4" />
+    <path
+       style="fill:url(#swatch11);fill-opacity:0;stroke-width:0.264583"
+       d="M 128,0 H 31.999999 L 0,31.999999 v 95.999991 l 31.999999,-0.05 V 47.999999 l 16,-16 H 128 Z"
+       id="path5" />
+    <path
+       style="fill:url(#swatch12);stroke-width:0.264583"
+       d="M 20,0 0,20 V 80 H 20 V 30 L 30,20 H 80 V 0 Z"
+       id="path8" />
+    <path
+       style="fill:url(#swatch12);fill-opacity:1;stroke-width:0.264583"
+       d="m 0,340 20,20 H 80 V 340 H 30 L 20,330 V 280 H 0 Z"
+       id="path8-2" />
+    <path
+       style="fill:url(#swatch10);stroke-width:0.264583"
+       d="m 200,0 20,20 V 80 H 200 V 30 L 190,20 H 140 V 0 Z"
+       id="path8-7" />
+    <path
+       style="fill:url(#swatch12);stroke-width:0.264583"
+       d="m 220,340 -20,20 h -60 v -20 h 50 l 10,-10 v -50 h 20 z"
+       id="path8-2-9" />
+    <path
+       style="fill:url(#swatch9);stroke-width:0.264583"
+       d="M 79.999998,100.05652 20,160 v 80 L 39.999999,260 140,259.4991 200,200 v -80 l -20,-20 z"
+       id="path9" />
+    <path
+       style="fill:url(#swatch12);fill-opacity:1;stroke-width:0.264583"
+       d="M 279.99999,39.999999 H 290 V 319.99998 h -10.00001 z"
+       id="path12" />
+    <text
+       xml:space="preserve"
+       style="font-size:139.092px;font-family:'Space Mono';-inkscape-font-specification:'Space Mono, Normal';text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:url(#swatch10);fill-opacity:1;stroke-width:0.264582"
+       x="328.17731"
+       y="192.23244"
+       id="text12"><tspan
+         sodipodi:role="line"
+         id="tspan12"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:139.092px;font-family:Oxanium;-inkscape-font-specification:'Oxanium, @wght=600';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;font-variation-settings:'wght' 600;fill:url(#swatch10);stroke-width:0.264582"
+         x="328.17731"
+         y="192.23244">Hype</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:139.092px;font-family:'Space Mono';-inkscape-font-specification:'Space Mono, Normal';text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:url(#swatch12);fill-opacity:1;stroke-width:0.264582"
+       x="664.1156"
+       y="192.23244"
+       id="text12-3"><tspan
+         sodipodi:role="line"
+         id="tspan12-3"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:139.092px;font-family:Oxanium;-inkscape-font-specification:'Oxanium, @wght=600';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;font-variation-settings:'wght' 600;fill:url(#swatch12);stroke-width:0.264582"
+         x="664.1156"
+         y="192.23244">rion</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:43.6418px;font-family:Oxanium;-inkscape-font-specification:'Oxanium, @wght=600';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;font-variation-settings:'wght' 600;text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:url(#swatch12);fill-opacity:1;stroke-width:0.264583"
+       x="336.81415"
+       y="278.297"
+       id="text13"><tspan
+         sodipodi:role="line"
+         id="tspan13"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:43.6418px;font-family:'Space Mono';-inkscape-font-specification:'Space Mono, @wght=600';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;font-variation-settings:'wght' 600;stroke-width:0.264583;fill:url(#swatch12)"
+         x="336.81415"
+         y="278.297">HIGHLIGHTS</tspan></text>
+  </g>
+</svg>
