@@ -8,8 +8,7 @@
 </p>
 
 <p align="center">
-  Le clip migliori delle tue live di Twitch, pronte in verticale.<br>
-  Programma per Windows.
+  Le clip migliori delle tue live di Twitch, pronte in verticale.
 </p>
 
 <p align="center">
